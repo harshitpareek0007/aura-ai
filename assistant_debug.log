@@ -1,0 +1,513 @@
+2026-04-10 22:08:10,525 [ERROR] Porcupine wake-word init failed, falling back to recognizer: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+Traceback (most recent call last):
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\voice_assistant.py", line 1733, in wait_for_wake_word
+    porcupine = pvporcupine.create(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_factory.py", line 89, in create
+    return Porcupine(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_porcupine.py", line 212, in __init__
+    raise self._PICOVOICE_STATUS_TO_EXCEPTION[status](
+pvporcupine._porcupine.PorcupineActivationLimitError: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+2026-04-10 22:21:24,572 [ERROR] Porcupine wake-word init failed, falling back to recognizer: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+Traceback (most recent call last):
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\voice_assistant.py", line 1733, in wait_for_wake_word
+    porcupine = pvporcupine.create(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_factory.py", line 89, in create
+    return Porcupine(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_porcupine.py", line 212, in __init__
+    raise self._PICOVOICE_STATUS_TO_EXCEPTION[status](
+pvporcupine._porcupine.PorcupineActivationLimitError: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+2026-04-10 22:42:06,289 [DEBUG] Calling CoUninitialize()
+2026-04-10 22:42:06,290 [DEBUG] CoUninitialize() done.
+2026-04-10 22:42:06,360 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x00000176FE2C7CA0>.Release() -> 0
+2026-04-10 22:42:06,361 [DEBUG] 0 active COM objects: Removed <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x00000176FE2C7CA0>
+2026-04-10 22:42:06,361 [DEBUG] Remaining: []
+2026-04-10 22:44:16,945 [ERROR] Porcupine wake-word init failed, falling back to recognizer: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+Traceback (most recent call last):
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\voice_assistant.py", line 1755, in wait_for_wake_word
+    porcupine = pvporcupine.create(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_factory.py", line 89, in create
+    return Porcupine(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_porcupine.py", line 212, in __init__
+    raise self._PICOVOICE_STATUS_TO_EXCEPTION[status](
+pvporcupine._porcupine.PorcupineActivationLimitError: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+2026-04-10 22:50:50,046 [ERROR] Porcupine wake-word init failed, falling back to recognizer: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+Traceback (most recent call last):
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\voice_assistant.py", line 1783, in wait_for_wake_word
+    porcupine = pvporcupine.create(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_factory.py", line 89, in create
+    return Porcupine(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_porcupine.py", line 212, in __init__
+    raise self._PICOVOICE_STATUS_TO_EXCEPTION[status](
+pvporcupine._porcupine.PorcupineActivationLimitError: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+2026-04-10 22:52:05,316 [DEBUG] wrap_outparam(<POINTER(ISpeechObjectTokens) ptr=0x18a21062730 at 18a21133740>)
+2026-04-10 22:52:05,316 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a210726a0 at 18a24362fc0>
+2026-04-10 22:52:05,317 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x18a2107af10 at 18a24362e40>)
+2026-04-10 22:52:05,317 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x18a2107af10 at 18a24362e40>)
+2026-04-10 22:52:05,317 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:52:05,317 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:52:05,317 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a1eec8170 at 18a243631c0>
+2026-04-10 22:52:05,317 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:52:05,317 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a2107af10 at 18a243632c0>
+2026-04-10 22:52:05,317 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:52:05,318 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:52:05,318 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x18a2107af10 at 18a243631c0>
+2026-04-10 22:52:05,318 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107af10 at 18a24363140>
+2026-04-10 22:52:05,318 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x18a1eec8170 at 18a24363240>
+2026-04-10 22:52:05,318 [DEBUG] Release <POINTER(ITypeLib) ptr=0x18a1e730c00 at 18a243632c0>
+2026-04-10 22:52:05,318 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107af10 at 18a24362e40>
+2026-04-10 22:52:05,318 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x18a2107b4b0 at 18a24362e40>)
+2026-04-10 22:52:05,318 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x18a2107b4b0 at 18a24362e40>)
+2026-04-10 22:52:05,318 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:52:05,318 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:52:05,318 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a1eec8170 at 18a24363240>
+2026-04-10 22:52:05,318 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:52:05,318 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a2107b4b0 at 18a24363340>
+2026-04-10 22:52:05,318 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:52:05,319 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:52:05,319 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x18a2107b4b0 at 18a24363240>
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b4b0 at 18a243630c0>
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x18a1eec8170 at 18a24363140>
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(ITypeLib) ptr=0x18a1e730c00 at 18a24363340>
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b4b0 at 18a24362e40>
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x18a2107af10 at 18a243631c0>
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(IEnumVARIANT) ptr=0x18a210726a0 at 18a24362f40>
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(ISpeechObjectTokens) ptr=0x18a21062730 at 18a21133740>
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x18a2107b4b0 at 18a24363240>
+2026-04-10 22:52:05,319 [DEBUG] wrap_outparam(<POINTER(ISpeechObjectToken) ptr=0x18a2107b4b0 at 18a21133740>)
+2026-04-10 22:52:05,319 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x18a2107b4b0 at 18a21133740>
+2026-04-10 22:52:05,554 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,557 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,557 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,557 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x18a2107b660 at 18a243632c0>)
+2026-04-10 22:52:05,558 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x18a2107b660 at 18a243632c0>)
+2026-04-10 22:52:05,558 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:52:05,559 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:52:05,559 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a1eec8170 at 18a243633c0>
+2026-04-10 22:52:05,559 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:52:05,559 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a2107b660 at 18a243634c0>
+2026-04-10 22:52:05,559 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:52:05,559 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:52:05,559 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x18a2107b660 at 18a243633c0>
+2026-04-10 22:52:05,559 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b660 at 18a243630c0>
+2026-04-10 22:52:05,559 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x18a1eec8170 at 18a24363440>
+2026-04-10 22:52:05,560 [DEBUG] Release <POINTER(ITypeLib) ptr=0x18a1e730c00 at 18a243634c0>
+2026-04-10 22:52:05,560 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b660 at 18a243632c0>
+2026-04-10 22:52:05,560 [DEBUG] unimplemented method _ISpeechVoiceEvents_VoiceChange called
+2026-04-10 22:52:05,560 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x18a2107b660 at 18a243633c0>
+2026-04-10 22:52:05,560 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,610 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,610 [DEBUG] unimplemented method _ISpeechVoiceEvents_Sentence called
+2026-04-10 22:52:05,610 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,610 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,610 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:05,610 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,610 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,610 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:05,610 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,712 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,712 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,712 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,712 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:05,712 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,712 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,712 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:05,712 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,762 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,762 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:05,762 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,762 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,762 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:05,762 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,864 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,864 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:05,864 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,864 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,864 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:05,864 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,915 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,915 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,915 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,915 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:05,915 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:05,915 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:05,915 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:05,915 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,016 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,016 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:06,016 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,016 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,016 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:06,016 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,117 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,117 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:06,117 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,117 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,117 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:06,117 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,167 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,167 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:06,167 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,167 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,167 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:06,167 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,268 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,268 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:06,268 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,268 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,268 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:06,268 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,369 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,369 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:52:06,369 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:06,369 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:06,369 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:52:06,369 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:07,126 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:07,126 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:07,249 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:07,250 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:07,250 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:07,250 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:21,444 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:21,444 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:21,445 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:21,445 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x18a2107b660 at 18a24362e40>)
+2026-04-10 22:52:21,445 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x18a2107b660 at 18a24362e40>)
+2026-04-10 22:52:21,445 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:52:21,445 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:52:21,445 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a1eec8170 at 18a24363140>
+2026-04-10 22:52:21,445 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:52:21,445 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a2107b660 at 18a243630c0>
+2026-04-10 22:52:21,445 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:52:21,445 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:52:21,445 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x18a2107b660 at 18a24363140>
+2026-04-10 22:52:21,445 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b660 at 18a24363040>
+2026-04-10 22:52:21,446 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x18a1eec8170 at 18a24363440>
+2026-04-10 22:52:21,446 [DEBUG] Release <POINTER(ITypeLib) ptr=0x18a1e730c00 at 18a243630c0>
+2026-04-10 22:52:21,446 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b660 at 18a24362e40>
+2026-04-10 22:52:21,446 [DEBUG] unimplemented method _ISpeechVoiceEvents_VoiceChange called
+2026-04-10 22:52:21,446 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x18a2107b660 at 18a24363140>
+2026-04-10 22:52:21,446 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:21,446 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:21,446 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:21,446 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:21,446 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:52:21,446 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:52:21,446 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:53:41,875 [ERROR] Porcupine wake-word init failed, falling back to recognizer: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+Traceback (most recent call last):
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\voice_assistant.py", line 1835, in wait_for_wake_word
+    while True:
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_factory.py", line 89, in create
+    return Porcupine(
+  File "D:\edge downlodes\-AI-ASSISTANT-main\-AI-ASSISTANT-main\.venv\lib\site-packages\pvporcupine\_porcupine.py", line 212, in __init__
+    raise self._PICOVOICE_STATUS_TO_EXCEPTION[status](
+pvporcupine._porcupine.PorcupineActivationLimitError: Initialization failed:
+  [0] b5abd58 00000136: e390eff
+  [1] b5abd58 00000136: 3a359e9
+  [2] b5abd58 00000136: ee6ef30
+2026-04-10 22:53:55,675 [DEBUG] wrap_outparam(<POINTER(ISpeechObjectTokens) ptr=0x17d0eb51ca0 at 17d0ec23740>)
+2026-04-10 22:53:55,676 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d0ea76500 at 17d0d9d2ac0>
+2026-04-10 22:53:55,676 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2c40>)
+2026-04-10 22:53:55,676 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2c40>)
+2026-04-10 22:53:55,676 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:53:55,676 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:53:55,676 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d0c8bf9b0 at 17d0d9d2e40>
+2026-04-10 22:53:55,676 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:53:55,676 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d11c52760 at 17d0d9d2f40>
+2026-04-10 22:53:55,676 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:53:55,677 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:53:55,677 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d2e40>
+2026-04-10 22:53:55,677 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2dc0>
+2026-04-10 22:53:55,677 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x17d0c8bf9b0 at 17d0d9d2ec0>
+2026-04-10 22:53:55,677 [DEBUG] Release <POINTER(ITypeLib) ptr=0x17d0c883f40 at 17d0d9d2f40>
+2026-04-10 22:53:55,677 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2c40>
+2026-04-10 22:53:55,677 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x17d11c529a0 at 17d0d9d2c40>)
+2026-04-10 22:53:55,677 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x17d11c529a0 at 17d0d9d2c40>)
+2026-04-10 22:53:55,677 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:53:55,677 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:53:55,677 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d0c8bf9b0 at 17d0d9d2ec0>
+2026-04-10 22:53:55,677 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:53:55,677 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d11c529a0 at 17d0d9d2fc0>
+2026-04-10 22:53:55,678 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:53:55,678 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:53:55,678 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x17d11c529a0 at 17d0d9d2ec0>
+2026-04-10 22:53:55,678 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c529a0 at 17d0d9d2d40>
+2026-04-10 22:53:55,678 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x17d0c8bf9b0 at 17d0d9d2dc0>
+2026-04-10 22:53:55,678 [DEBUG] Release <POINTER(ITypeLib) ptr=0x17d0c883f40 at 17d0d9d2fc0>
+2026-04-10 22:53:55,678 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c529a0 at 17d0d9d2c40>
+2026-04-10 22:53:55,678 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d2e40>
+2026-04-10 22:53:55,678 [DEBUG] Release <POINTER(IEnumVARIANT) ptr=0x17d0ea76500 at 17d0d9d2bc0>
+2026-04-10 22:53:55,678 [DEBUG] Release <POINTER(ISpeechObjectTokens) ptr=0x17d0eb51ca0 at 17d0ec23740>
+2026-04-10 22:53:55,678 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x17d11c529a0 at 17d0d9d2ec0>
+2026-04-10 22:53:55,678 [DEBUG] wrap_outparam(<POINTER(ISpeechObjectToken) ptr=0x17d11c529a0 at 17d0ec23740>)
+2026-04-10 22:53:55,679 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x17d11c529a0 at 17d0ec23740>
+2026-04-10 22:53:55,802 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,802 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,802 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,802 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2f40>)
+2026-04-10 22:53:55,802 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2f40>)
+2026-04-10 22:53:55,802 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:53:55,803 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:53:55,803 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d0c8bf9b0 at 17d0d9d3040>
+2026-04-10 22:53:55,803 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:53:55,803 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d11c52760 at 17d0d9d3140>
+2026-04-10 22:53:55,803 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:53:55,803 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:53:55,803 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d3040>
+2026-04-10 22:53:55,803 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2d40>
+2026-04-10 22:53:55,803 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x17d0c8bf9b0 at 17d0d9d30c0>
+2026-04-10 22:53:55,803 [DEBUG] Release <POINTER(ITypeLib) ptr=0x17d0c883f40 at 17d0d9d3140>
+2026-04-10 22:53:55,803 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2f40>
+2026-04-10 22:53:55,803 [DEBUG] unimplemented method _ISpeechVoiceEvents_VoiceChange called
+2026-04-10 22:53:55,803 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d3040>
+2026-04-10 22:53:55,803 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,804 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,804 [DEBUG] unimplemented method _ISpeechVoiceEvents_Sentence called
+2026-04-10 22:53:55,804 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,804 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,804 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:55,804 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,804 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,804 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:55,804 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,905 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,905 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,905 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,905 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:55,905 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,905 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,905 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:55,905 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,956 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,956 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:55,956 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:55,956 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:55,956 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:55,956 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,057 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,057 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:56,057 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,057 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,057 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:56,057 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,107 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,107 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,107 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,107 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:56,109 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,109 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,109 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:56,109 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,210 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,210 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:56,210 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,210 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,210 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:56,210 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,310 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,310 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:56,310 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,310 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,310 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:56,310 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,360 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,360 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:56,360 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,360 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,360 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:56,360 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,462 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,463 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:56,463 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,463 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,463 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:56,463 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,564 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,564 [DEBUG] unimplemented method _ISpeechVoiceEvents_Phoneme called
+2026-04-10 22:53:56,564 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:56,564 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:56,564 [DEBUG] unimplemented method _ISpeechVoiceEvents_Viseme called
+2026-04-10 22:53:56,564 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:57,324 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:57,324 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:57,532 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:57,532 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:53:57,532 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:53:57,532 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:01,199 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:01,199 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:01,199 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:01,199 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2c40>)
+2026-04-10 22:54:01,199 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2c40>)
+2026-04-10 22:54:01,199 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:54:01,199 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:54:01,200 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d0c8bf9b0 at 17d0d9d2dc0>
+2026-04-10 22:54:01,200 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:54:01,200 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d11c52760 at 17d0d9d2d40>
+2026-04-10 22:54:01,200 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:54:01,200 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:54:01,200 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d2dc0>
+2026-04-10 22:54:01,200 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2cc0>
+2026-04-10 22:54:01,200 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x17d0c8bf9b0 at 17d0d9d30c0>
+2026-04-10 22:54:01,200 [DEBUG] Release <POINTER(ITypeLib) ptr=0x17d0c883f40 at 17d0d9d2d40>
+2026-04-10 22:54:01,200 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2c40>
+2026-04-10 22:54:01,200 [DEBUG] unimplemented method _ISpeechVoiceEvents_VoiceChange called
+2026-04-10 22:54:01,200 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d2dc0>
+2026-04-10 22:54:01,200 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:01,200 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:01,200 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:01,200 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:01,200 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:01,200 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:01,200 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:01,538 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:01,538 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:01,538 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:01,538 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x18a2107b660 at 18a243633c0>)
+2026-04-10 22:54:01,538 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x18a2107b660 at 18a243633c0>)
+2026-04-10 22:54:01,538 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:54:01,538 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:54:01,538 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a1eec8170 at 18a243634c0>
+2026-04-10 22:54:01,538 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:54:01,539 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a2107b660 at 18a24363040>
+2026-04-10 22:54:01,539 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:54:01,539 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:54:01,539 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x18a2107b660 at 18a243634c0>
+2026-04-10 22:54:01,539 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b660 at 18a243632c0>
+2026-04-10 22:54:01,539 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x18a1eec8170 at 18a24363440>
+2026-04-10 22:54:01,539 [DEBUG] Release <POINTER(ITypeLib) ptr=0x18a1e730c00 at 18a24363040>
+2026-04-10 22:54:01,539 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b660 at 18a243633c0>
+2026-04-10 22:54:01,539 [DEBUG] unimplemented method _ISpeechVoiceEvents_VoiceChange called
+2026-04-10 22:54:01,539 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x18a2107b660 at 18a243634c0>
+2026-04-10 22:54:01,539 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:01,539 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:01,539 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:01,539 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:01,539 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:01,539 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:01,539 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:08,711 [DEBUG] get_user_data lookup: "your name" available keys: ['your name jarvis', 'my name black devil', 'world full of flowers', 'favourite colour black and']
+2026-04-10 22:54:08,779 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:08,779 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:08,779 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:08,779 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x18a2107b660 at 18a24363140>)
+2026-04-10 22:54:08,779 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x18a2107b660 at 18a24363140>)
+2026-04-10 22:54:08,780 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:54:08,780 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:54:08,780 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a1eec8170 at 18a243630c0>
+2026-04-10 22:54:08,780 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:54:08,780 [DEBUG] Release <POINTER(IUnknown) ptr=0x18a2107b660 at 18a243632c0>
+2026-04-10 22:54:08,780 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:54:08,782 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:54:08,782 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x18a2107b660 at 18a243630c0>
+2026-04-10 22:54:08,782 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b660 at 18a24362e40>
+2026-04-10 22:54:08,782 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x18a1eec8170 at 18a24363440>
+2026-04-10 22:54:08,782 [DEBUG] Release <POINTER(ITypeLib) ptr=0x18a1e730c00 at 18a243632c0>
+2026-04-10 22:54:08,782 [DEBUG] Release <POINTER(IDispatch) ptr=0x18a2107b660 at 18a24363140>
+2026-04-10 22:54:08,782 [DEBUG] unimplemented method _ISpeechVoiceEvents_VoiceChange called
+2026-04-10 22:54:08,782 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x18a2107b660 at 18a243630c0>
+2026-04-10 22:54:08,782 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:08,782 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:08,782 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:08,783 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:08,783 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:08,783 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.AddRef() -> 2
+2026-04-10 22:54:08,783 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000018A1FD6BCA0>.Release() -> 1
+2026-04-10 22:54:08,833 [DEBUG] get_user_data lookup: "your name" available keys: ['your name jarvis', 'my name black devil', 'world full of flowers', 'favourite colour black and']
+2026-04-10 22:54:08,838 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:08,838 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:08,838 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:08,838 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d3040>)
+2026-04-10 22:54:08,838 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d3040>)
+2026-04-10 22:54:08,838 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:54:08,838 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:54:08,838 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d0c8bf9b0 at 17d0d9d3140>
+2026-04-10 22:54:08,838 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:54:08,839 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d11c52760 at 17d0d9d2cc0>
+2026-04-10 22:54:08,839 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:54:08,839 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:54:08,839 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d3140>
+2026-04-10 22:54:08,839 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2f40>
+2026-04-10 22:54:08,839 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x17d0c8bf9b0 at 17d0d9d30c0>
+2026-04-10 22:54:08,839 [DEBUG] Release <POINTER(ITypeLib) ptr=0x17d0c883f40 at 17d0d9d2cc0>
+2026-04-10 22:54:08,839 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d3040>
+2026-04-10 22:54:08,839 [DEBUG] unimplemented method _ISpeechVoiceEvents_VoiceChange called
+2026-04-10 22:54:08,839 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d3140>
+2026-04-10 22:54:08,839 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:08,839 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:08,839 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:08,839 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:08,839 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:08,839 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:08,840 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,168 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,169 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,169 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,169 [DEBUG] wrap_outparam(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2dc0>)
+2026-04-10 22:54:40,169 [DEBUG] GetBestInterface(<POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2dc0>)
+2026-04-10 22:54:40,169 [DEBUG] Does NOT implement IProvideClassInfo, trying IProvideClassInfo2
+2026-04-10 22:54:40,169 [DEBUG] Does NOT implement IProvideClassInfo/IProvideClassInfo2
+2026-04-10 22:54:40,169 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d0c8bf9b0 at 17d0d9d2d40>
+2026-04-10 22:54:40,169 [DEBUG] Default interface is {C74A3ADC-B727-4500-A84A-B526721C8B8C}
+2026-04-10 22:54:40,169 [DEBUG] Release <POINTER(IUnknown) ptr=0x17d11c52760 at 17d0d9d2f40>
+2026-04-10 22:54:40,169 [DEBUG] GetModule(TLIBATTR(GUID={C866CA3A-32F7-11D2-9602-00C04F8EE628}, Version=5.4, LCID=0, FLags=0x8))
+2026-04-10 22:54:40,169 [DEBUG] Implements default interface from typeinfo <class 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4.ISpeechObjectToken'>
+2026-04-10 22:54:40,170 [DEBUG] Final result is <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d2d40>
+2026-04-10 22:54:40,170 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2c40>
+2026-04-10 22:54:40,170 [DEBUG] Release <POINTER(ITypeInfo) ptr=0x17d0c8bf9b0 at 17d0d9d30c0>
+2026-04-10 22:54:40,170 [DEBUG] Release <POINTER(ITypeLib) ptr=0x17d0c883f40 at 17d0d9d2f40>
+2026-04-10 22:54:40,170 [DEBUG] Release <POINTER(IDispatch) ptr=0x17d11c52760 at 17d0d9d2dc0>
+2026-04-10 22:54:40,170 [DEBUG] unimplemented method _ISpeechVoiceEvents_VoiceChange called
+2026-04-10 22:54:40,170 [DEBUG] Release <POINTER(ISpeechObjectToken) ptr=0x17d11c52760 at 17d0d9d2d40>
+2026-04-10 22:54:40,170 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,170 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,170 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,170 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,170 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,170 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,170 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,434 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,434 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,434 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,434 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,434 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,434 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,612 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,612 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,612 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,612 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,612 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.AddRef() -> 2
+2026-04-10 22:54:40,612 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 1
+2026-04-10 22:54:40,780 [DEBUG] Calling CoUninitialize()
+2026-04-10 22:54:40,780 [DEBUG] CoUninitialize() done.
+2026-04-10 22:54:40,819 [DEBUG] <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>.Release() -> 0
+2026-04-10 22:54:40,820 [DEBUG] 0 active COM objects: Removed <comtypes.client._events.CreateEventReceiver.<locals>.Sink object at 0x0000017D0D861210>
+2026-04-10 22:54:40,820 [DEBUG] Remaining: []

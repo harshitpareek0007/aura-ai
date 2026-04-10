@@ -1,0 +1,10 @@
+pyttsx3
+SpeechRecognition
+wikipedia
+pvporcupine
+PyAudio
+python-vlc
+pygame
+requests
+psutil
+python-dateutil
